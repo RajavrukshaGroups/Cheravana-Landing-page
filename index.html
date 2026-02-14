@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CheRaVaNa – Nature to Nutrition</title>
+
+        <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/fevicons/favicon.ico" />
+
+    <link rel="icon" type="image/png" sizes="16x16" href="/fevicons/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/fevicons/favicon-32x32.png" />
+
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/fevicons/apple-touch-icon.png" />
+
+    <!-- Android Chrome -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/fevicons/android-chrome-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/fevicons/android-chrome-512x512.png" />
+
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="/fevicons/site.webmanifest" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            deepGreen: '#2F5D3A',
+                            freshGreen: '#6B8E23',
+                           // orange: '#F4A261',
+                            pink: '#C94F7C',
+                            purple: '#6A4C93',
+                            brown: '#8B5E3C',
+                            cream: '#F7F3EC',
+                            charcoal: '#2B2B2B',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        premium: '0 10px 40px rgba(0,0,0,0.08)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .grainy {
+            position: relative;
+        }
+        .grainy::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            opacity: 0.03;
+            background-image: url("https://www.transparenttextures.com/patterns/felt.png");
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-brand-cream text-brand-charcoal font-sans antialiased overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/index.jsx"></script>
+</body>
+</html>
